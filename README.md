@@ -8,7 +8,7 @@
 ![Dashboard Preview](https://img.shields.io/badge/Status-Production%20Ready-success?style=flat-square)
 ![Version](https://img.shields.io/badge/Version-2.0.0-blue?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-yellow?style=flat-square)
-
+ 
  
 ## 🚀 Overview
 
